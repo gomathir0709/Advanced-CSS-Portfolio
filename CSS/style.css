@@ -104,4 +104,18 @@ section h2 {
         box-shadow: 0 3px 10px rgba(255, 255, 255, 0.05);
     }
 }
+/* 11. Navigation hover effect */
+nav a:hover {
+    color: #ffcc00;
+    text-decoration: underline;
+}
+
+/* 12. Section hover effect */
+section {
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
 
