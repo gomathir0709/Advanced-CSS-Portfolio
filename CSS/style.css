@@ -92,4 +92,16 @@ section h2 {
         padding: 20px;
     }
 }
+/* 10. Dark mode theme */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: #121212;
+        --text-color: #ffffff;
+        --white: #1e1e1e;
+    }
+
+    section {
+        box-shadow: 0 3px 10px rgba(255, 255, 255, 0.05);
+    }
+}
 
