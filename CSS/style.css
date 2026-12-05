@@ -78,4 +78,18 @@ section h2 {
     color: var(--primary-color);
     margin-bottom: 10px;
 }
+/* 9. Responsive design for tablets and mobiles */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
 
